@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Configuracion local del editor/herramientas
+.claude/
+
+# Base de datos local (se recrea automaticamente al iniciar la app)
+Accesos.db
+
+# Resultados de entrenamiento YOLO (se regeneran al reentrenar)
+runs/
+
+# Pesos pre-entrenados sin usar (solo last.pt es el modelo en produccion)
+yolov8n-seg.pt
+yolov8m-seg.pt
+yolov8s-seg.pt

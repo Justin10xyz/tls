@@ -1,0 +1,4 @@
+train: Dataset/train
+val: Dataset/val
+nc: 5
+names: ["A", "E", "I", "O", "U"]
